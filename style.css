@@ -1,0 +1,368 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    /* background-color: rgb(36, 36, 36); */
+}
+
+.col img{
+    width: 40px;
+   margin-top: 15px;
+   margin-left: 30px;
+}
+.topbar .logo img{
+     color: white;
+     width: 40px;
+     /* margin-top: 15px; */
+     padding: 10px 0px;
+     margin-left: 20px;
+}
+.sidebar{
+    position: fixed;
+    margin-top: 80PX;
+
+    left: 0%;
+    top: 0%;
+    bottom: 0%;
+    /* padding: 24px; */
+    /* padding-top: 74px; */
+    
+    
+}
+.sidebar .content{
+    margin-left: 8px;
+    margin-top: 9px;
+    width: 336px;
+    height: 690px;
+    background-color: rgb(36, 36, 36);
+    border-radius: 10px;
+}
+
+h5{
+    padding-top: 15px;
+    color: white;
+    padding-left: 15px;
+    
+}
+
+
+.sidebar.logo img{
+    width: 1px;
+   height: 1px;
+}
+.sidebar .navigation ul{
+    list-style: none;
+    margin-top: 20px;
+}
+.sidebar .navigation ul li{
+    padding: 10px 0px;
+}
+.sidebar .navigation ul li a{
+    color: #b3b3b3;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+}
+.sidebar .navigation ul li .fa{
+    font-size: 20px;
+    margin-right: 10px;
+}
+.sidebar .navigation ul li a:hover{
+    color: #fff;
+}
+.sidebar .policies{
+    position: absolute;
+    bottom: 100px;
+}
+.sidebar .policies ul{
+    list-style: none;
+}
+.sidebar .policies ul li{
+    padding-bottom: 5px;
+}
+.sidebar .policies ul li a{
+     color: #b3b3b3;
+     text-decoration: none;
+    font-weight: 500;
+    font-size: 10px;
+}
+.sidebar .policies ul li a:hover{
+text-decoration: underline;
+}
+.main-container{
+    margin-left: 350px;
+    margin-bottom: 100px;
+}
+.topbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; /* Make it stretch full width */
+    background-color: #000; /* Adjust to your design */
+    padding: 10px 20px;
+    z-index: 1000; /* Keeps it above other content */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Optional shadow */
+        /* display: flex;
+        justify-content: space-between;
+        padding: 14px 30px;   
+        position: sticky; */
+}
+.main-container {
+    padding-top: 90px;
+    /* height: 500PX; Adjust based on topbar height */
+}
+.topbar .prev-next-button input{
+    color: #7a7a7a;
+    cursor: not-allowed;
+    padding-left: 10px;
+    width: 500px;
+    height: 44px;
+    border-radius: 50px;
+    font-size: 20px;
+    border: 0px;
+    margin-right: 10px;
+    background-color: rgb(36, 36, 36) ;
+}
+.topbar .navbar{
+    display: flex;
+    align-items: center;
+}
+.topbar .navbar ul{
+    list-style: none;
+}
+.topbar .navbar ul li{
+    display: inline-block;
+    margin: 0px 8px;
+    width: 70px;
+}
+.topbar .navbar ul li a{
+    color: #b3b3b3;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.topbar .navbar ul li a:hover{
+    color: #fff;
+    font-size: 15px;
+}
+.topbar .navbar button{
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 30px;
+    border: 0px;
+    border-radius: 40px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+.topbar .navbar button:hover{
+    background-color: #f2f2f2;
+}
+.spotify-playlists{
+    height: 100%;
+    background-color: rgb(36, 36, 36);
+    border-radius: 10px;
+    padding: 20px 40px;
+}
+.spotify-playlists h2{
+    padding-top: 10px;
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.spotify-playlists a{
+    text-decoration: none;
+}
+.spotify-playlists .list{
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+}
+.spotify-playlists .list .item{
+    min-width: 180px;
+    width: 200px;
+    height: 250px;
+    padding: 10px;
+    background-color: #181818;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all ease 0.4s;
+
+}
+.spotify-playlists .list .item:hover{
+    background-color: #252525;
+}
+.spotify-playlists .list .item img{
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.spotify-playlists .list .item .play{
+    position: relative;
+    align-items: center;
+}
+.spotify-playlists .list .item .play .fa{
+    position: absolute;
+    right: 10px;
+    top: -60px;
+    padding: 18px;
+    background-color: #1db954;
+    border-radius: 100%;
+    opacity: 0;
+    transition: all ease 0.4s;
+
+}
+.spotify-playlists .list .item:hover .play .fa{
+    opacity: 1;
+    transform: translateY(-20px);
+}
+.spotify-playlists .list .item h4{
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+.spotify-playlists .list .item p{
+    color: #989898;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 500;
+}
+.row{
+    justify-content: space-evenly;
+    display: flex;
+    list-style: none;
+}
+.row .col{
+    color: white;
+    margin-top: 20px;
+   
+}
+.row .col li{
+ font-weight: 800;
+}
+.row .col li a{
+    color: rgb(178, 169, 169);
+
+}
+.row .col li a:hover{
+
+    color: white;
+    text-decoration: underline;
+  
+}
+footer{
+     padding-top: 30px;
+
+}
+footer a{
+    color: white;
+    text-decoration: none;
+   
+}
+.library{
+    display: flex;
+   padding-top: 10px;
+}
+.library i{
+   padding-top: 15px;
+   margin-left: 195px;
+}
+.createplaylist{ 
+    height: 150px;
+    margin-top: 50px;
+    margin-left: 5px;
+    margin-right: 5px;
+    background-color: rgb(65, 64, 64);
+    color: white;
+    border-radius: 10px;
+}
+.createplaylist p{
+    margin-left: 15px;
+}
+.createplaylist button{
+     margin-left: 15px;
+     border-radius: 20px;
+     height: 35px;
+     width: 120px;
+}
+.podcasts{
+     height: 150px;
+    margin-top: 50px;
+    margin-left: 5px;
+    margin-right: 5px;
+    background-color: rgb(65, 64, 64);
+    color: white;
+    border-radius: 10px;
+
+}
+.podcasts p{
+     margin-left: 15px;
+}
+.podcasts button{
+   margin-left: 15px;
+     border-radius: 20px;
+     height: 35px;
+     width: 140px;  
+}
+.cookies{
+    
+    margin-left: 10px;
+    margin-top: 40px;
+    justify-content: space-evenly;
+}
+.cookies ul{
+    font-size: 12px;
+    list-style: none;
+
+}
+.cookies ul li{
+    
+    padding-left: 18px;
+    padding-top: 10px;
+    display: inline-block;
+    justify-content: space-around;
+}
+.cookies a{
+    color: rgb(181, 180, 180);
+    text-decoration: none;
+    text-size-adjust: 10px;
+   
+}
+.cookies .text{
+    color: white;
+    padding-top: 50px;
+    padding-left: 17px;
+    /* padding-top: 25px; */
+}
+.cookies .text:hover{
+    text-decoration: underline;
+}
+.language button{
+    margin-top: 45px;
+    margin-left: 25px;
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: 80px;
+    border-radius: 15px;
+
+}
+.home{
+    border-radius: 50%;
+  padding: 10px;
+     background-color: rgb(65, 64, 64);
+    }
+    
